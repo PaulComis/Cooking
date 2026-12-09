@@ -3,6 +3,8 @@
 ## Mains
 - [Chicken Satay](chickensatay.md)
 - [Chicken Makahni, Butter Chicken](chickenmakhani.md)
+- [Chili](chili.md)
+- [Kleftico](kleftico.md)
 
 ## Sundries
 
@@ -15,3 +17,4 @@
 
 ## Misc
 - [Cycling Enery Bars](energybars.md)
+- [Jam](jam.md)
