@@ -1,0 +1,9 @@
+title: The Paul Comis Cookbook
+description: A collection of family favourites
+
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: default

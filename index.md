@@ -5,7 +5,7 @@
 - [Chicken Makahni, Butter Chicken](chickenmakhani.md)
 - [Chili](chili.md)
 - [Kleftico](kleftico.md)
-- [Slow Cooked Belly Pork](slowcookbelly.md)
+- [Slow Cooked Belly Pork](slowcookporkbelly.md)
 
 ## Sundries
 - [Cheese Biscuits](CheeseBiscuits.md)

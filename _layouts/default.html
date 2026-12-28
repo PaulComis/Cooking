@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+    <meta name="description" content="{{ site.description }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body{% if page.url == "/" %} class="homepage"{% endif %}>
+    <div class="page-shell">
+      {% if page.url != "/" %}
+        <a class="back-link" href="{{ '/' | relative_url }}" aria-label="Back to the recipe list">
+          <span aria-hidden="true">&larr;</span> All recipes
+        </a>
+      {% endif %}
+      <main class="content" id="main-content">
+        {{ content }}
+      </main>
+    </div>
+  </body>
+</html>
