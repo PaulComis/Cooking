@@ -6,34 +6,22 @@
 - 2 tbsp peanut butter
 - 1 tin coconut milk
 - 2 tbsp thai red curry paste
-- 1 lemon, juiced</p>
+- 1 lemon, juiced
 
-To serve</p>
+To serve
 
 - 350g Rice
-- <> rocket leaves
+- rocket leaves
 
-#Method
-wash the spring onions and trim the roots and tops then slice diagonally into 2cm strips
+## Method
 
-chop the chicken into 2cm cubes
-Heat some oil in pan
-fry the onions until floppy then set them aside
-Add some more oil and cook the chicken in batches until they are sealed then remove them from the pan</p>
-
-Add more oil</p>
-</li>
-<li>
-<p dir="auto">then add the red curry paste, and fry until fragrant</p>
-</li>
-<li>
-<p dir="auto">add the peanut butter and coconut milk and stir until combined</p>
-</li>
-<li>
-<p dir="auto">reduce the heat to low and add the chicken</p>
-</li>
-<li>
-<p dir="auto">cook until the sauce is reduced (for atleast 20 mins)</p>
-</li>
-<li>
-<p dir="auto">finally, add the spring onions and cook for 2 more mins</p>
+1. Wash the spring onions and trim the roots and tops, then slice diagonally into 2cm strips.
+2. Chop the chicken into 2cm cubes.
+3. Heat some oil in a pan.
+4. Fry the onions until floppy, then set them aside.
+5. Add more oil and cook the chicken in batches until sealed, then remove it from the pan.
+6. Add more oil, then add the red curry paste and fry until fragrant.
+7. Add the peanut butter and coconut milk and stir until combined.
+8. Reduce the heat to low and add the chicken.
+9. Cook until the sauce has reduced, for at least 20 minutes.
+10. Finally, add the spring onions and cook for 2 more minutes.
