@@ -1,6 +1,6 @@
 # Energy Bars
 
-From the GCN show (on youtube)[https://bit.ly/2Vtobsu]
+From the GCN show [on youtube](https://bit.ly/2Vtobsu)
 
 Preparation Time : 10 mins
 
@@ -8,7 +8,7 @@ Cooking Time : 10 mins
 
 Serves : 16 bars
 
-# Ingredients
+## Ingredients
 
 - 120 ml Sunflower oil
 - 200g Soft Dark Brown Sugar
@@ -22,18 +22,20 @@ Serves : 16 bars
 - 50g Chopped Dates
 - 225g Oats / Rolled oats / oatmeal
 
-# Part 1/3 : Make the sauce
+## Method
+
+### Part 1/3 : Make the sauce
 
 - Heat the oil over a low heat
 - Add the sugar, syrup, peanut butter and vanilla extract
 - Stir until melted and mixed together
 
-# Part 2/3 : Add the nuts, berries and oats
+### Part 2/3 : Add the nuts, berries and oats
 
 - then add the seeds, nuts, sultanas and dates and stir in
 - gradually add the oats continually stirring, until the oats are coated
 
-# Part 3/3 : Bake and cut
+### Part 3/3 : Bake and cut
 
 - transfer the mixture to a lined baking tin
 - firmly and evenly press the mixture down, so it is even
